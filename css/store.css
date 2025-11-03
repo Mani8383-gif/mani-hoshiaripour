@@ -1,0 +1,141 @@
+:root {
+  --md-sys-color-primary: rgb(155 203 251);
+  --md-sys-color-surface-tint: rgb(155 203 251);
+  --md-sys-color-on-primary: rgb(0 51 83);
+  --md-sys-color-primary-container: rgb(14 74 115);
+  --md-sys-color-on-primary-container: rgb(206 229 255);
+  --md-sys-color-secondary: rgb(185 200 218);
+  --md-sys-color-on-secondary: rgb(35 50 64);
+  --md-sys-color-secondary-container: rgb(58 72 87);
+  --md-sys-color-on-secondary-container: rgb(213 228 247);
+  --md-sys-color-tertiary: rgb(211 191 230);
+  --md-sys-color-on-tertiary: rgb(56 42 73);
+  --md-sys-color-tertiary-container: rgb(80 64 97);
+  --md-sys-color-on-tertiary-container: rgb(238 219 255);
+  --md-sys-color-error: rgb(255 180 171);
+  --md-sys-color-on-error: rgb(105 0 5);
+  --md-sys-color-error-container: rgb(147 0 10);
+  --md-sys-color-on-error-container: rgb(255 218 214);
+  --md-sys-color-background: rgb(16 20 24);
+  --md-sys-color-on-background: rgb(224 226 232);
+  --md-sys-color-surface: rgb(16 20 24);
+  --md-sys-color-on-surface: rgb(224 226 232);
+  --md-sys-color-surface-variant: rgb(66 71 78);
+  --md-sys-color-on-surface-variant: rgb(194 199 207);
+  --md-sys-color-outline: rgb(140 145 152);
+  --md-sys-color-outline-variant: rgb(66 71 78);
+  --md-sys-color-shadow: rgb(0 0 0);
+  --md-sys-color-scrim: rgb(0 0 0);
+  --md-sys-color-inverse-surface: rgb(224 226 232);
+  --md-sys-color-inverse-on-surface: rgb(45 49 53);
+  --md-sys-color-inverse-primary: rgb(47 98 140);
+  --md-sys-color-primary-fixed: rgb(206 229 255);
+  --md-sys-color-on-primary-fixed: rgb(0 29 51);
+  --md-sys-color-primary-fixed-dim: rgb(155 203 251);
+  --md-sys-color-on-primary-fixed-variant: rgb(14 74 115);
+  --md-sys-color-secondary-fixed: rgb(213 228 247);
+  --md-sys-color-on-secondary-fixed: rgb(14 29 42);
+  --md-sys-color-secondary-fixed-dim: rgb(185 200 218);
+  --md-sys-color-on-secondary-fixed-variant: rgb(58 72 87);
+  --md-sys-color-tertiary-fixed: rgb(238 219 255);
+  --md-sys-color-on-tertiary-fixed: rgb(35 21 51);
+  --md-sys-color-tertiary-fixed-dim: rgb(211 191 230);
+  --md-sys-color-on-tertiary-fixed-variant: rgb(80 64 97);
+  --md-sys-color-surface-dim: rgb(16 20 24);
+  --md-sys-color-surface-bright: rgb(54 57 62);
+  --md-sys-color-surface-container-lowest: rgb(11 15 18);
+  --md-sys-color-surface-container-low: rgb(24 28 32);
+  --md-sys-color-surface-container: rgb(28 32 36);
+  --md-sys-color-surface-container-high: rgb(39 42 47);
+  --md-sys-color-surface-container-highest: rgb(50 53 57);
+}
+
+body{
+  background-color: var(--md-sys-color-on-primary-container);
+color: white;
+height: 100%;
+}
+.grid-box{
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: 50px 1fr 1fr 50px;
+    grid-template-areas: "h h h h h h h h h"
+                         "d d d d d d d d d"
+                         "s s s s s s s s s"
+                         "f f f f f f f f f" ;
+                         gap: 5px;
+}
+.main{
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: 50px auto 50px;
+    grid-template-areas:"h h"
+                        "c c"
+                        "f f" ;
+}
+a{
+   color: white;
+    cursor: pointer;
+    text-decoration: none
+}
+form{
+     background-color: var(--md-sys-color-background);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 4px 10px black;
+}
+button{
+    cursor: pointer;
+    border-radius: 3px;
+    padding: .6rem;
+    background: linear-gradient(to right, #0ea5e9, #38bdf8);
+}
+.navbar{ 
+    background-color: var(--md-sys-color-background);
+    padding: 1rem;
+    border-radius: 5px;
+    grid-area: h;
+}
+.contact{
+    grid-area: s;
+}
+span{
+    border-left: solid black 2px;
+    padding-left: 4px;
+}
+.describtion{
+    background-color: var(--md-sys-color-background);
+    color: white;
+    box-shadow: 0px 4px 10px black;
+    border-radius: 5px;
+    direction: rtl;
+    font-size: 20px;
+    grid-area: d;  
+}
+.ndes{
+     background-color: var(--md-sys-color-background);
+    box-shadow: 0px 4px 10px black;
+    margin-top: 5rem;
+     border-radius: 5px;
+     direction: rtl;
+    font-size: 23px;
+    line-height: 3rem;
+    height: 26rem;
+    grid-area: c;
+ 
+}
+.foot{
+     background-color: var(--md-sys-color-background);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  grid-area: f;
+  padding: 2rem;
+  border-radius: 5px;
+}
